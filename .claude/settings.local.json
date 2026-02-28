@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create vite@latest app -- --template react-ts 2>&1 | tail -5)",
+      "Bash(cd /Users/nabylb/Documents/COMPANYS/ThreeFourteen/Clients/FMY/Github/landing/app && npm install 2>&1 | tail -3)",
+      "Bash(npm install -D tailwindcss @tailwindcss/vite lucide-react 2>&1 | tail -3)",
+      "Bash(npx tsc --noEmit 2>&1)",
+      "Bash(npm run build 2>&1)",
+      "Bash(npm run dev 2>&1 | head -10)",
+      "Bash(bun add lucide-react 2>&1 | tail -5)",
+      "Bash(bun run build 2>&1)",
+      "Bash(bun remove vite @vitejs/plugin-react && bun add -d vite@^6 @vitejs/plugin-react@^4 2>&1 | tail -5)",
+      "Bash(kill %1 2>/dev/null; bun run build 2>&1)",
+      "Bash(npx tsc -b 2>&1)",
+      "Bash(npx vite build 2>&1)",
+      "Bash(pkill -f \"vite\" 2>/dev/null; sleep 1; npx vite build --mode production 2>&1)",
+      "Bash(rm -rf node_modules bun.lockb package-lock.json && bun install 2>&1 | tail -5)",
+      "Bash(bun vite build 2>&1)",
+      "Bash(cp -r /Users/nabylb/Documents/COMPANYS/ThreeFourteen/Clients/FMY/Github/landing/old/documents public/ 2>/dev/null; ls public/documents/ 2>/dev/null | head -20)",
+      "Bash(ls public/images/partner-*.png 2>/dev/null | wc -l && ls public/images/partner-*.png 2>/dev/null | head -5)",
+      "Bash(cd /Users/nabylb/Documents/COMPANYS/ThreeFourteen/Clients/FMY/Github/landing && bun add -d tailwindcss @tailwindcss/vite && bun add lucide-react react-router 2>&1 | tail -5)",
+      "Bash(bun remove react-router-dom vite @vitejs/plugin-react && bun add -d vite@^6 @vitejs/plugin-react@^4 2>&1 | tail -5)",
+      "Bash(pkill -f vite 2>/dev/null)",
+      "Bash(bun vite --port 5173 2>&1 | head -20)",
+      "Bash(sleep 3 && curl -s http://localhost:5173/ | grep \"Fondation\" | head -1)"
+    ]
+  }
+}
